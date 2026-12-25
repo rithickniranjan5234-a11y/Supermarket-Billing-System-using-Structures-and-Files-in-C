@@ -252,6 +252,6 @@ The file is opened with `rb+`. After reading the product, `fseek()` moves back o
 
 | Member | Contribution |
 |---|---|
-| [Name 1] | Program design and product structure |
-| [Name 2] | Billing logic and file handling |
-| [Name 3] | Testing, documentation and presentation |
+| [THIRUPATHI G] | Program design and product structure |
+| [RITHICK NIRANJAN S] | Billing logic and file handling |
+| [PRABU V] | Testing, documentation and presentation |
